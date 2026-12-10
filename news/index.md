@@ -25,12 +25,11 @@
   extra repo both locally and on GitHub. In `r4ds-8` two exercises
   review the picture with `ls /workspaces` and `git remote -v`.
 
-- `census-1` is split in two. `census-1` keeps the Texas income map and
-  adds two exercises on the margin of error: a table of the counties
-  where it is largest relative to the estimate, and a second map of that
-  share. The new `census-2` takes the state education chart and the
-  California age scatterplot, with the scatterplot’s log scale now a
-  step of its own. They run 17 and 18 exercises instead of 28.
+- The census tutorials are gone. `census` had been split into `census-1`
+  (*Mapping Census Data*) and `census-2` (*Census Demographics*) earlier
+  in this development cycle; both are removed, with their data files and
+  the tidycensus dependency. The topic tutorials move up to orderings 12
+  to 15.
 
 - The R4DS family is renumbered `r4ds-1` through `r4ds-10`, each
   spin-out in the slot after its parent: `music` is now `r4ds-2`, the
@@ -46,12 +45,6 @@
   tutorial. Older entries below use the names current when they were
   written.
 
-- The census tutorials’ folders are `census-1` and `census-2` (formerly
-  `census` and `demographics`), so their order is visible at a glance;
-  their titles stay *Mapping Census Data* and *Census Demographics*. The
-  list order is `r4ds-1` to `r4ds-10`, then `census-1` and `census-2`,
-  then the topic tutorials.
-
 - Every Summary now ends the same way. Its first exercise is a final
   render, commit and push, answered with the URL of `analysis.qmd` (or
   `index.qmd`) on GitHub; that link is the record of the whole file. The
@@ -61,9 +54,8 @@
   separate repo-URL exercise is gone too, since the file URL contains
   it.
 
-- Every commit question asks for `git log --oneline -3`. The three
-  census questions that accepted “a short note describing how you
-  committed and pushed” now do too.
+- Every commit question asks for `git log --oneline -3`; none accepts “a
+  short note describing how you committed and pushed” any more.
 
 - No tutorial explains how to take a screenshot any more. That sentence
   belongs to the first three `vscode.tutorials`; every screenshot
@@ -95,15 +87,15 @@
   With `prediction-markets` (split from `r4ds-4` in August) the family
   runs 18–25 exercises per tutorial, and the VS Code list shows each
   spin-out directly after its parent (`ordering` 1–10), followed by
-  `census-1`, `baseball`, `ducks`, `sharks`, and `movies`.
+  `baseball`, `ducks`, `sharks`, and `movies`.
 
 - `spiderman` is retired; its Spider-Man comparison is now the closing
   topic of `movies`.
 
 - `ducks` and `sharks` are rebuilt on the multi-page website form that
   `baseball` introduced, and every tutorial now follows the
-  three-exercise caching arc exactly once. `census-1` and `baseball`
-  were shortened as well; every tutorial now runs 18–28 exercises.
+  three-exercise caching arc exactly once. `baseball` was shortened as
+  well; every tutorial now runs 18–28 exercises.
 
 - Package-wide clean-up: every question carries a complete plain-text
   copy of its prompt; faked listings include the `AGENTS.md` that every

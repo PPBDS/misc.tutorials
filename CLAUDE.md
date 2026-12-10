@@ -48,9 +48,9 @@ the commands — [`getwd()`](https://rdrr.io/r/base/getwd.html),
 Terminal — because students arrive fresh from the infrastructure
 tutorials and should see exactly what is happening. `r4ds-2` adds the
 transition note: “We will soon stop giving you commands like these and
-just have AI do it.” Every other tutorial — `r4ds-3` on, `census-1`,
-`baseball`, … — follows the base guide’s goal-stated + bash-`ls` form.
-(This narrowing is one instance of the pacing gradient recorded below.)
+just have AI do it.” Every other tutorial — `r4ds-3` on, `baseball`, … —
+follows the base guide’s goal-stated + bash-`ls` form. (This narrowing
+is one instance of the pacing gradient recorded below.)
 
 **Override — `antigravity` is a setup tutorial.** It moved here from
 `vscode.tutorials` in November 2026 and sits first (ordering 1), just
@@ -161,20 +161,13 @@ choices, shared with `vscode.tutorials`:
 
 ## What this package is
 
-A collection of tutorials covering material from two companion texts,
-plus a set of topic tutorials:
+A setup tutorial, a family of tutorials covering material from one
+companion text, and a set of topic tutorials:
 
 - **[R for Data Science (2e)](https://r4ds.hadley.nz/)** — the **R4DS
   family**, ten tutorials, `r4ds-1` through `r4ds-10`: five parents and,
   directly after each, the tutorial split out of it (see the renumbering
   note below).
-- **[Analyzing US Census Data](https://walker-data.com/census-r/)** by
-  Kyle Walker — the `census-1` and `census-2` tutorials (titled *Mapping
-  Census Data* and *Census Demographics*). The second was split out of
-  the first in October 2026, when `census-1` had reached 28 exercises:
-  `census-1` keeps the Texas income map (plus two margin-of-error
-  exercises added in the split), and `census-2` takes the state
-  education chart and the California age scatterplot.
 - **Topic tutorials** (`baseball`, `ducks`, `sharks`, `movies`) —
   organized around a domain rather than a book. The first three are
   *project-tier* (each builds a multi-page website); `movies` builds a
@@ -182,13 +175,12 @@ plus a set of topic tutorials:
 
 **The organizing theme is storage technology.** Each R4DS-family
 tutorial sources its data from a different sort of storage — delimited
-files, spreadsheets, databases, Arrow files, spatial formats, scraped
-HTML, and web APIs — and then works with that data using the
+files, spreadsheets, databases, Arrow files, spatial formats, and
+scraped HTML — and then works with that data using the
 **[tidyverse](https://www.tidyverse.org/)**. The storage technology is
 the spine of each tutorial; the subject-area domain (Billboard, births,
 pop music, basketball recruits, school districts, time use, crypto,
-prediction markets, wildfires, film rankings, census demographics) is
-chosen to suit it.
+prediction markets, wildfires, film rankings) is chosen to suit it.
 
 The division of the R for Data Science material into tutorials is
 reasonable but **arbitrary** — the same material could be split into
@@ -275,40 +267,32 @@ sentence of its Introduction (and, in the past tense, in its Summary).
 | 9 | `r4ds-8` | Arrow / Parquet | arrow | `markets.parquet`, `history.parquet`, `groups.parquet`, `market_groups.parquet` | 22 Arrow; 19 Joins; 17 Dates and times |
 | 10 | `r4ds-9` | Spatial JSON | jsonlite, leaflet, purrr | `wildfires.geojson` | 23 Hierarchical data; 9 Layers |
 | 11 | `r4ds-10` | Scraped HTML (Wayback Machine) | rvest, httr2, purrr | `imdb_snapshots.rds` | 24 Web scraping; 25 Functions; 26 Iteration |
-| 12 | `census-1` | Web API | tidycensus, sf | `income_tx.rds` | — |
-| 13 | `census-2` | Web API | tidycensus | `edu_state.rds`, `age_ca.rds` | — |
-| 14 | `baseball` | R data package (Lahman) | Lahman | [`Lahman::Teams`](http://cdalzell.github.io/Lahman/reference/Teams.md), [`Lahman::Batting`](http://cdalzell.github.io/Lahman/reference/Batting.md), [`Lahman::People`](http://cdalzell.github.io/Lahman/reference/People.md) | — |
-| 15 | `ducks` | Delimited files (CSV) | sf, rnaturalearth, ggridges | `mallards.csv` | — |
-| 16 | `sharks` | Delimited files (CSV) | maps | `attacks_clean.csv` | — |
-| 17 | `movies` | Delimited files (CSV) | tidyverse | `movies.csv` | — |
+| 12 | `baseball` | R data package (Lahman) | Lahman | [`Lahman::Teams`](http://cdalzell.github.io/Lahman/reference/Teams.md), [`Lahman::Batting`](http://cdalzell.github.io/Lahman/reference/Batting.md), [`Lahman::People`](http://cdalzell.github.io/Lahman/reference/People.md) | — |
+| 13 | `ducks` | Delimited files (CSV) | sf, rnaturalearth, ggridges | `mallards.csv` | — |
+| 14 | `sharks` | Delimited files (CSV) | maps | `attacks_clean.csv` | — |
+| 15 | `movies` | Delimited files (CSV) | tidyverse | `movies.csv` | — |
 
 `baseball`, `ducks` and `sharks` are **project-tier** tutorials that
 build a multi-page website (see the next section); every other tutorial
-builds a single published `analysis.qmd` page. `census-2` shares its
-storage technology (the Census API) with `census-1`, which it was split
-from. The four topic tutorials (`baseball`, `ducks`, `sharks`, `movies`)
-are organized around a domain rather than a storage technology they
-introduce, per the project tier’s *topic-driven, not a new storage
-technology* override. A spin-out shares its storage technology with the
-parent it was split from (`r4ds-2` with `r4ds-1`, `r4ds-4` with
-`r4ds-3`, `r4ds-6` with `r4ds-5`, `r4ds-8` with `r4ds-7`); `r4ds-10` is
-the one spin-out that took a storage technology (scraped HTML) with it,
-leaving `r4ds-9` purely spatial.
+builds a single published `analysis.qmd` page. The four topic tutorials
+(`baseball`, `ducks`, `sharks`, `movies`) are organized around a domain
+rather than a storage technology they introduce, per the project tier’s
+*topic-driven, not a new storage technology* override. A spin-out shares
+its storage technology with the parent it was split from (`r4ds-2` with
+`r4ds-1`, `r4ds-4` with `r4ds-3`, `r4ds-6` with `r4ds-5`, `r4ds-8` with
+`r4ds-7`); `r4ds-10` is the one spin-out that took a storage technology
+(scraped HTML) with it, leaving `r4ds-9` purely spatial.
 
 **List order.** Each tutorial’s YAML header sets `learnr2:` /
 `ordering: <n>`, which fixes its place in the VS Code tutorial list
 (lowest first; tutorials without it sort after, by folder name). The
 current order is the `#` column above: `antigravity` (1), `r4ds-1`
-through `r4ds-10` (2–11), then `census-1` and `census-2` (12–13), then
-the topic tutorials (14–17). Only the first thirteen positions are
-deliberate; the order after the census pair is not considered important.
-The two census folders are numbered for the same reason, even though
-their titles are *Mapping Census Data* and *Census Demographics*: the
-order should be visible at a glance. A new tutorial must set an
-`ordering`. Because `ordering` controls the sequence, folder names carry
-no numeric prefix (the r4ds folders were renamed from `01-r4ds-1` …
-`05-r4ds-9` to `r4ds-1` … `r4ds-5` in October 2026, before the November
-renumbering).
+through `r4ds-10` (2–11), then the topic tutorials (12–15). Only the
+first eleven positions are deliberate; the order of the topic tutorials
+is not considered important. A new tutorial must set an `ordering`.
+Because `ordering` controls the sequence, folder names carry no numeric
+prefix (the r4ds folders were renamed from `01-r4ds-1` … `05-r4ds-9` to
+`r4ds-1` … `r4ds-5` in October 2026, before the November renumbering).
 
 ## Project tutorials (`baseball` and later)
 
@@ -350,8 +334,8 @@ type; the fourth is specific to the website form `baseball` uses):
   infrastructure**, and need not introduce an unused storage technology.
   `baseball` does not: its “storage” is simply the **Lahman** R data
   package. The storage-spine framing in *What this package is* applies
-  to the `r4ds-*`/`census-1` tutorials; for this tier the spine relaxes
-  to “domain + canonical data source.” Still teach the data ecosystem in
+  to the `r4ds-*` tutorials; for this tier the spine relaxes to
+  “domain + canonical data source.” Still teach the data ecosystem in
   knowledge drops (for baseball: Lahman as the season-level gold
   standard, with Retrosheet/Statcast/**baseballr** as the finer-grained
   frontier).
@@ -446,8 +430,8 @@ machinery are **gone**. This section records the
   rule). `r4ds-1` and `r4ds-2` are a student’s first data-science
   tutorials, so they hand students an explicit, working
   `download.file("<url>", "data/<file>")` command. Every later tutorial
-  (`r4ds-3` onward, `census-1`, the topic tutorials) just points
-  students at the stable URL and lets them choose how to fetch it
+  (`r4ds-3` onward, the topic tutorials) just points students at the
+  stable URL and lets them choose how to fetch it
   ([`download.file()`](https://rdrr.io/r/utils/download.file.html) or
   AI).
 - **Large data files are gitignored, not committed.** `r4ds-5` and
@@ -514,9 +498,9 @@ be listed in `DESCRIPTION` (`Imports` or `Suggests`) or GitHub Actions
 `R CMD check` fails. This package keeps only `learnr2` under `Imports`
 (with `Remotes: PPBDS/learnr2`, since it is not on CRAN) (`utils` was
 dropped along with `R/zzz.R` — see *Data handling*); every
-tutorial-specific package (arrow, DBI, duckdb, readxl, sf, tidycensus,
-leaflet, rvest, …) lives under `Suggests`. When a new tutorial adds a
-library, add it to `Suggests`.
+tutorial-specific package (arrow, DBI, duckdb, readxl, sf, leaflet,
+rvest, …) lives under `Suggests`. When a new tutorial adds a library,
+add it to `Suggests`.
 
 ## Checking
 
