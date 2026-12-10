@@ -14,7 +14,7 @@ Package website: <https://ppbds.github.io/misc.tutorials/>
 ## About this package
 
 **misc.tutorials** is a collection of interactive tutorials covering *R
-for Data Science* essentials, US Census data analysis, and a set of
+for Data Science* essentials and a set of
 topic tutorials (baseball, ducks, sharks, movies). Tutorials are built
 with the **[learnr2](https://ppbds.github.io/learnr2/)** package and run
 in the browser via Quarto and WebR.
@@ -61,21 +61,15 @@ tutorial draws on are listed below.
 | Tutorial | Data | R4DS chapters |
 |----|----|----|
 | `r4ds-1` | Billboard Hot 100 (CSV) | Data import; Data tidying; Layers |
-| `r4ds-2` | US births (spreadsheet) | Spreadsheets; Layers; Exploratory data analysis; Communication |
-| `music` | Million Song Dataset sample (CSV) | Data import; Missing values; Exploratory data analysis |
-| `nba-recruits` | NBA recruits (spreadsheet) | Spreadsheets; Factors; Exploratory data analysis |
-| `r4ds-3` | School district test scores (DuckDB database) | Databases; Logical vectors; Numbers |
-| `time-use` | American Time Use Survey (DuckDB database) | Databases; Dates and times; Factors |
-| `r4ds-4` | Cryptocurrency prices (Parquet) | Arrow; Joins; Dates and times |
-| `prediction-markets` | Manifold prediction markets (Parquet) | Arrow; Joins; Dates and times |
-| `r4ds-5` | Wildfire perimeters (GeoJSON) | Hierarchical data; Layers |
-| `imdb-rankings` | IMDb Top 250 snapshots (scraped HTML) | Web scraping; Functions; Iteration |
-
-### Analyzing US Census Data
-
-We have one tutorial, `census`, covering material from [*Analyzing US
-Census Data: Methods, Maps, and Models in
-R*](https://walker-data.com/census-r/index.html) by Kyle Walker.
+| `r4ds-2` | Million Song Dataset sample (CSV) | Data import; Missing values; Exploratory data analysis |
+| `r4ds-3` | US births (spreadsheet) | Spreadsheets; Layers; Exploratory data analysis; Communication |
+| `r4ds-4` | NBA recruits (spreadsheet) | Spreadsheets; Factors; Exploratory data analysis |
+| `r4ds-5` | School district test scores (DuckDB database) | Databases; Logical vectors; Numbers |
+| `r4ds-6` | American Time Use Survey (DuckDB database) | Databases; Dates and times; Factors |
+| `r4ds-7` | Cryptocurrency prices (Parquet) | Arrow; Joins; Dates and times |
+| `r4ds-8` | Manifold prediction markets (Parquet) | Arrow; Joins; Dates and times |
+| `r4ds-9` | Wildfire perimeters (GeoJSON) | Hierarchical data; Layers |
+| `r4ds-10` | IMDb Top 250 snapshots (scraped HTML) | Web scraping; Functions; Iteration |
 
 ### Topic tutorials
 

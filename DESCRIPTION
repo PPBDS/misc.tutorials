@@ -1,6 +1,6 @@
 Package: misc.tutorials
 Title: Miscellaneous Tutorials
-Version: 0.3.2.9004
+Version: 0.3.2.9005
 Authors@R:
     c(
     person(given = "David",
@@ -9,8 +9,8 @@ Authors@R:
            email = "dave.kane@gmail.com",
            comment = c(ORCID = "0000-0002-6660-3934")))
 Description: Collection of interactive tutorials, including material from
-    'R for Data Science (2e)' by Wickham, Cetinkaya-Rundel, and Grolemund,
-    and from 'Analyzing US Census Data' by Walker. Tutorials are built
+    'R for Data Science (2e)' by Wickham, Cetinkaya-Rundel, and Grolemund.
+    Tutorials are built
     with the 'learnr2' package and run in the browser via 'Quarto' and 'WebR'.
 Depends: R (>= 4.1.0)
 SystemRequirements: Quarto command line tool
@@ -48,6 +48,5 @@ Suggests:
     scales,
     sf,
     testthat,
-    tidycensus,
     tidyr,
     tidyverse

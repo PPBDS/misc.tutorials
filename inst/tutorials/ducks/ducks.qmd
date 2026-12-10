@@ -9,7 +9,7 @@ format: live-html
 engine: knitr
 toc: true
 learnr2:
-  ordering: 15
+  ordering: 13
 ---
 
 {{< include _extensions/r-wasm/live/_knitr.qmd >}}
