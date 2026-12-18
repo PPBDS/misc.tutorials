@@ -7,17 +7,15 @@
 \title{Miscellaneous Tutorials}
 \description{
 The misc.tutorials package provides interactive tutorials in three groups:
-the R for Data Science family, a US Census data tutorial, and topic
-tutorials organized around a subject rather than a book. The R for Data
+a setup tutorial, the R for Data Science family, and topic tutorials
+organized around a subject rather than a book. The R for Data
 Science tutorials are based on
 \href{https://r4ds.hadley.nz/}{\emph{R for Data Science (2e)}} by Hadley Wickham,
-Mine Çetinkaya-Rundel, and Garrett Grolemund. The Census tutorial draws from
-\href{https://walker-data.com/census-r/}{\emph{Analyzing US Census Data: Methods, Maps, and Models in R}}
-by Kyle Walker.
+Mine Çetinkaya-Rundel, and Garrett Grolemund.
 }
 \details{
-A collection of interactive tutorials covering R for Data Science essentials,
-US Census data analysis, and a set of topic tutorials. The tutorials are
+A collection of interactive tutorials covering R for Data Science essentials
+and a set of topic tutorials. The tutorials are
 built with the learnr2 package, which renders each one to a static page
 whose code runs in the browser via WebR.
 }
@@ -48,15 +46,6 @@ works with that data.
 }
 }
 
-\section{Census Data Tutorial}{
-
-Two tutorials cover US Census data with the tidycensus package:
-\strong{census-1} maps median household income across Texas counties, and
-the margin of error behind it, with choropleth maps drawn with ggplot2;
-\strong{census-2} charts educational attainment by state and median age by
-California county.
-}
-
 \section{Topic Tutorials}{
 
 Four tutorials are organized around a subject: \strong{baseball} (the
@@ -71,7 +60,7 @@ website; movies builds a single page.
 To run a tutorial, use:
 \code{learnr2::run_tutorial(name = "short_tutorial_name", package = "misc.tutorials")}
 
-Available tutorial names are: antigravity, r4ds-1 through r4ds-10, census-1, census-2,
+Available tutorial names are: antigravity, r4ds-1 through r4ds-10,
 baseball, ducks, sharks, and movies.
 }
 

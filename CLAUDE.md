@@ -4,7 +4,7 @@
 
 ## Base tutorial guide (read this first)
 
-These tutorials inherit the **base tutorial guide** — the default contract for authoring any normal data science tutorial in this ecosystem, at `claude-md/tutorials/CLAUDE.md` in the [PPBDS/ai-rules](https://github.com/PPBDS/ai-rules) repo (locally: [`../ai-rules/claude-md/tutorials/CLAUDE.md`](../ai-rules/claude-md/tutorials/CLAUDE.md)). **Read it before working on any tutorial here.** It is the source of truth for everything common to all such tutorials:
+These tutorials inherit the **base tutorial guide** — the default contract for authoring any normal data science tutorial in this ecosystem, in the [learnr2-tutorials/making-tutorials](https://github.com/learnr2-tutorials/making-tutorials) repo (locally: [`../making-tutorials/`](../making-tutorials/)), whose README says where to find it. **Read it before working on any tutorial here.** It is the source of truth for everything common to all such tutorials:
 
 - the AI-era philosophy — students create artifacts by prompting an AI agent, not by typing code into exercise cells;
 - the workflow — student work lives in `analysis.qmd`; they render with `quarto render` in a bash terminal and view the result via **Live Server**;

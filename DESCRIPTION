@@ -1,6 +1,6 @@
 Package: misc.tutorials
 Title: Miscellaneous Tutorials
-Version: 0.3.2.9005
+Version: 0.3.3
 Authors@R:
     c(
     person(given = "David",
@@ -24,8 +24,6 @@ BugReports: https://github.com/PPBDS/misc.tutorials/issues
 URL: https://ppbds.github.io/misc.tutorials/, https://github.com/PPBDS/misc.tutorials
 Imports:
     learnr2
-Remotes:
-    PPBDS/learnr2
 Suggests:
     arrow,
     DBI,
