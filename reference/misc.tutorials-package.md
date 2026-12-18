@@ -1,20 +1,18 @@
 # Miscellaneous Tutorials
 
 The misc.tutorials package provides interactive tutorials in three
-groups: the R for Data Science family, a US Census data tutorial, and
-topic tutorials organized around a subject rather than a book. The R for
-Data Science tutorials are based on [*R for Data Science
+groups: a setup tutorial, the R for Data Science family, and topic
+tutorials organized around a subject rather than a book. The R for Data
+Science tutorials are based on [*R for Data Science
 (2e)*](https://r4ds.hadley.nz/) by Hadley Wickham, Mine
-Çetinkaya-Rundel, and Garrett Grolemund. The Census tutorial draws from
-[*Analyzing US Census Data: Methods, Maps, and Models in
-R*](https://walker-data.com/census-r/) by Kyle Walker.
+Çetinkaya-Rundel, and Garrett Grolemund.
 
 ## Details
 
 A collection of interactive tutorials covering R for Data Science
-essentials, US Census data analysis, and a set of topic tutorials. The
-tutorials are built with the learnr2 package, which renders each one to
-a static page whose code runs in the browser via WebR.
+essentials and a set of topic tutorials. The tutorials are built with
+the learnr2 package, which renders each one to a static page whose code
+runs in the browser via WebR.
 
 ## Antigravity
 
@@ -59,14 +57,6 @@ technology and then works with that data.
 - **r4ds-10**: IMDb Top 250 snapshots scraped from the Wayback Machine
   (web scraping, functions, iteration)
 
-## Census Data Tutorial
-
-Two tutorials cover US Census data with the tidycensus package:
-**census-1** maps median household income across Texas counties, and the
-margin of error behind it, with choropleth maps drawn with ggplot2;
-**census-2** charts educational attainment by state and median age by
-California county.
-
 ## Topic Tutorials
 
 Four tutorials are organized around a subject: **baseball** (the Lahman
@@ -81,7 +71,7 @@ To run a tutorial, use:
 `learnr2::run_tutorial(name = "short_tutorial_name", package = "misc.tutorials")`
 
 Available tutorial names are: antigravity, r4ds-1 through r4ds-10,
-census-1, census-2, baseball, ducks, sharks, and movies.
+baseball, ducks, sharks, and movies.
 
 ## See also
 
